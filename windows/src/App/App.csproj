@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>DealConnect</AssemblyName>
+    <RootNamespace>DealConnect.App</RootNamespace>
+    <ApplicationIcon>../../assets/icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="../../assets/icon.ico" Link="icon.ico" />
+    <AvaloniaResource Include="../../assets/icon-off.ico" Link="icon-off.ico" />
+    <AvaloniaResource Include="../../assets/logo.webp" Link="logo.webp" />
+    <AvaloniaResource Include="../../assets/flags/*.webp" Link="flags/%(Filename)%(Extension)" />
+    <AvaloniaResource Include="../../assets/mascot/*.webp" Link="mascot/%(Filename)%(Extension)" />
+    <AvaloniaResource Include="../../assets/fonts/*.ttf" Link="fonts/%(Filename)%(Extension)" />
+    <InternalsVisibleTo Include="Tests" />
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.*" />
+    <ProjectReference Include="../Core/Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+.DS_Store
+# Android
+.gradle/
+.kotlin/
+build/
+local.properties
+android/app/libs/
+*.jks
+*.keystore
+keystore.properties
+# Windows
+.tools/
+bin/
+obj/
+# Готовые файлы лежат в релизах
+out/

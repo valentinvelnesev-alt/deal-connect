@@ -1,0 +1,30 @@
+name: Проблема в приложении
+description: Что-то не работает или выглядит не так
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Не вставляйте ссылку подписки:** по ней подключится кто угодно."
+  - type: dropdown
+    id: system
+    attributes:
+      label: Приложение
+      options: [Android, Windows]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения и системы
+      placeholder: Deal Connect 1.2, Android 15, Samsung S24
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло
+      description: Что вы нажали, чего ждали и что увидели
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Журнал или снимок экрана
+      description: Перед отправкой проверьте, что в нём нет личных данных

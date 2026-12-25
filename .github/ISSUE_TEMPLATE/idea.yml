@@ -1,0 +1,15 @@
+name: Идея
+description: Чего не хватает
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: Приложение
+      options: [Android, Windows, Оба]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: Что добавить и зачем
+    validations: { required: true }

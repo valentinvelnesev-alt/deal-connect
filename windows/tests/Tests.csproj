@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><RootNamespace>DealConnect.Tests</RootNamespace><IsPackable>false</IsPackable><NoWarn>$(NoWarn);CA1416</NoWarn></PropertyGroup>
+  <ItemGroup><Compile Remove="Ask/**" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <PackageReference Include="Avalonia.Headless" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Skia" Version="12.2.2" />
+    <ProjectReference Include="../src/Core/Core.csproj" />
+    <ProjectReference Include="../src/App/App.csproj" />
+  </ItemGroup>
+</Project>
