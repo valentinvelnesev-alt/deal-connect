@@ -4,7 +4,7 @@ C# и Avalonia, ядра Xray и sing-box. Windows 10 (1809 и новее) и 11
 
 ## Собрать установщик
 
-Нужны .NET SDK 10 и NSIS. Скрипт написан для Mac.
+Нужны .NET SDK 10 и NSIS. Скрипт работает на Mac и Linux, для Linux NSIS ставится командой `sudo apt install nsis`.
 
 ```bash
 brew install makensis
